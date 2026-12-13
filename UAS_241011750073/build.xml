@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="UAS_241011750073" default="default" basedir=".">
+    <description>Builds, tests, and runs the project UAS_241011750073.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
